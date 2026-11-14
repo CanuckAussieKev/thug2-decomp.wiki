@@ -12,10 +12,8 @@ They light the ground, the walls and the skater round them, and the brightest ca
 
 ![Lamp lights: off on the left, on on the right](images/lamps.jpg)
 
-*New Orleans at night. Right: `rt_lights=1` with `rt_lights_strength=0.35` - the lamps light the pavement and the
-walls round them.*
-
-![Lamp lights: off on the left, on on the right](images/lamps-2.jpg)
+*New Orleans at night, the same view twice. Right: `rt_lights=1` with `rt_lights_strength=0.1` - the lamps light the
+street, the pavements and the walls, and the skater and the lamp posts cast their shadows.*
 
 ## Turning it on
 
@@ -28,7 +26,7 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
 
 | Key | Default | What it does |
 |---|---|---|
-| `rt_lights_strength` | 1 | How much of the lamps' light is added (0-8) |
+| `rt_lights_strength` | 0.35 | How much of the lamps' light is added (0-8) |
 | `rt_lights_shadowed` | 4 | The brightest lamps at each pixel traced for shadows (1-8) |
 | `rt_lights_max` | 64 | Lamps a view is lit by at most (1-256): the nearest and brightest |
 | `rt_lights_emissive` | 1 | Times the glows' and self-lit surfaces' brightness (0: only the level's light nodes) |
@@ -36,7 +34,8 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
 
 ## Tips and limits
 
-- In New Orleans the default strength (1) washes the streets out to white, with or without [HDR](HDR-and-Bloom):
-  `rt_lights_strength` 0.3 - 0.5 looks right there.
+- Known problem (being looked at): New Orleans' streets are lit by so many lamps that even the default strength (0.35)
+  washes them out to white, with or without [HDR](HDR-and-Bloom); about 0.1 looks right there. Levels with few lamps
+  (THPS3's Tokyo) change little.
 - The light already baked into the level stays, and the traced light adds to it.
 - The lamps don't light the bounce light or the reflections yet.
