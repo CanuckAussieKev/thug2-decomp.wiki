@@ -16,7 +16,9 @@ The original's sky is a painted dome with a sun sprite and a lens flare. These s
 
 ![Sky, clouds and sun: the original on the left, the new sky on the right](images/sky-beach.jpg)
 
-*Australia. Left: the painted sky. Right: `rt_sky`, `rt_clouds`, `rt_sun`, `rt_shafts`, `rt_sky_model` and the haze.*
+*Australia, one view split down the middle. Left: the painted sky - its painted sea band along the horizon. Right:
+`rt_sky`, `rt_clouds`, `rt_sun`, `rt_shafts`, `rt_sky_model` and the haze - a real sky, clouds and the sea running out
+to the horizon.*
 
 ![Australia's beach under the new sky](images/sky-sea.jpg)
 
