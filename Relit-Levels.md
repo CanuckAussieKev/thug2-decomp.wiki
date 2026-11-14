@@ -5,11 +5,12 @@ THUG2's lighting is baked into each level: the light and shade are painted into 
 the light of the sun, the sky and the bounce - and lights the level again with it. With the level's own sun it looks as
 before; move the sun or change its colour and the shadows, shade and bounce light follow.
 
-![Relit Boston: the level's own sun on top, the sun moved below](images/relit-sun.jpg)
+![Relit Boston: the sun ahead of the camera on top, behind it below](images/relit-sun.jpg)
 
-*The same view twice. Top: Boston relit with its own sun. Bottom: the sun moved low over the left with the console's
-`rt sun` - the bricks it now reaches brighten, and the cannons' and the tree's shadows turn with it. Both with
-`rt_shadows=1`, `rt_shadow_match_bake=0` (see below).*
+*Boston's cannon square twice, the sun moved round to the opposite side with the console's `rt sun`. Top: the sun
+ahead of the camera, over the left - the barrel's near side is in shade and the shadows reach back toward the camera.
+Bottom: the sun behind the camera on the right - the barrel lights up, and its shadow and the spoked wheels' fall
+forward across the bricks; the skater's shadow swings round with them. Default shadow strength.*
 
 ## Turning it on
 
@@ -35,7 +36,4 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
   `rt sun source game` switches `rt_sun_source` without a restart.
 - `rt_sky_model=1` gives the sun the colour a real sky would (warm when low): the relit level takes it.
 - A level lit only by lamps (indoors) keeps its lighting.
-- Known problem (being fixed): with any sun but the level's own (`rt sun`, `rt_sun_source=game` or a direction),
-  `rt_shadow_match_bake=1` - the default - cuts square, hard-edged holes into the ray-traced shadows. Set
-  `rt_shadow_match_bake=0` while you move the sun. Long shadows that cross the whole square at a low sun are real:
-  the tall buildings around it cast them.
+- Long shadows that cross the whole square at a low sun are real: the tall buildings around it cast them.
