@@ -3,9 +3,11 @@
 Surfaces the game gives a shine (an environment map) - glass, polished metal, wet-looking floors - reflect what is
 really around them instead of the game's painted reflection.
 
-![Reflections: off on the left, on on the right](images/rt-reflections.jpg)
+![Reflections: off on top, on below](images/rt-reflections.jpg)
 
-*Australia. Right: `rt_reflections=1` on the shop window.*
+*Australia, the same view twice, along a glass wall. Top: the game's painted reflection. Bottom: `rt_reflections=1`
+(`rt_reflection_strength=1`, `rt_glass_reflectance=0.35`) - the skater, the railing and the buildings across the
+street show in the glass.*
 
 ## Turning it on
 
@@ -26,4 +28,7 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
 ## Limits
 
 - Only surfaces the game already made shiny reflect. Water has its own effect: [Water](Water).
-- A level with nothing shiny looks the same with it on.
+- A level with nothing shiny looks the same with it on. Most of what the game made shiny is glass, which reflects
+  little looking straight at it: the reflections show best along a window at a low angle. Polished floors, metal and
+  stone that the game left without a shine don't reflect yet, even with [surface maps](Per-Pixel-Lighting).
+- Windows painted into a building's wall texture (much of Boston) are small and reflect only faintly.
