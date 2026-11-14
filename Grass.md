@@ -7,7 +7,7 @@ on the lawn.
 
 ![Grass: off on the left, on on the right](images/grass.jpg)
 
-*Skatopia. Right: `grass=1`.*
+*Skatopia, the same view twice. Right: `grass=1` at its default density and height - blades standing out of the lawn.*
 
 ## Turning it on
 
