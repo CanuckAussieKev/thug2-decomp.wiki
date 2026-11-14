@@ -10,11 +10,13 @@ Effects a film camera would add, over the finished picture:
 
 ![Depth of field: off on the left, on on the right](images/dof.jpg)
 
-*Right: `rt_dof=1` - the buildings down the street go soft, the skater stays sharp.*
+*Boston, the same view twice. Right: `rt_dof=1` at `rt_dof_strength=1` (the default 0.4 is gentler) - the buildings
+down the street go soft, the skater stays sharp.*
 
 ![Colour grade: off on the left, skate_video on the right](images/grade.jpg)
 
-*Right: `rt_grade=skate_video` with a vignette and grain.*
+*The same view twice. Right: `rt_grade=skate_video` with `rt_grade_vignette=1` and `rt_grade_grain=0.5` - punchier
+colour, deeper blacks, dark corners.*
 
 ## Turning it on
 
