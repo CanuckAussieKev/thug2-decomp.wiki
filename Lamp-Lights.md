@@ -8,12 +8,14 @@ makes them real lights:
 - its glows - lamp halos, neon tubes, light cones;
 - in a dark level, its self-lit surfaces - lamp heads, lit windows, signs.
 
-They light the ground, the walls and the skater round them, and the brightest cast ray-traced shadows.
+They light the ground, the walls and the skater round them, and the brightest cast ray-traced shadows. Each one
+lights a pool round itself that fades with distance, so a lamp-lit street gets bright patches and dark gaps, not an
+even wash of light.
 
 ![Lamp lights: off on the left, on on the right](images/lamps.jpg)
 
-*New Orleans at night, the same view twice. Right: `rt_lights=1` with `rt_lights_strength=0.1` - the lamps light the
-street, the pavements and the walls, and the skater and the lamp posts cast their shadows.*
+*New Orleans at night, the same view twice. Right: `rt_lights=1` at the default strength - the lamps light the
+pavements and the walls round them in warm pools, and the middle of the street stays dark.*
 
 ## Turning it on
 
@@ -26,7 +28,7 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
 
 | Key | Default | What it does |
 |---|---|---|
-| `rt_lights_strength` | 0.35 | How much of the lamps' light is added (0-8) |
+| `rt_lights_strength` | 1 | How much of the lamps' light is added (0-8; Options: 0.35, 0.6, 1, 2) |
 | `rt_lights_shadowed` | 4 | The brightest lamps at each pixel traced for shadows (1-8) |
 | `rt_lights_max` | 64 | Lamps a view is lit by at most (1-256): the nearest and brightest |
 | `rt_lights_emissive` | 1 | Times the glows' and self-lit surfaces' brightness (0: only the level's light nodes) |
@@ -34,8 +36,7 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
 
 ## Tips and limits
 
-- Known problem (being looked at): New Orleans' streets are lit by so many lamps that even the default strength (0.35)
-  washes them out to white, with or without [HDR](HDR-and-Bloom); about 0.1 looks right there. Levels with few lamps
-  (THPS3's Tokyo) change little.
+- Where many lamps overlap, their light stops adding up once a surface is fully lit: at the default strength a busy
+  street doesn't burn out to white, with or without [HDR](HDR-and-Bloom).
 - The light already baked into the level stays, and the traced light adds to it.
 - The lamps don't light the bounce light or the reflections yet.
