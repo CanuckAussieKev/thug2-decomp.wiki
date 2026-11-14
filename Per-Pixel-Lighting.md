@@ -12,13 +12,15 @@ On top of that:
 - **De-lighting** (`rt_delight=1`) - evens out the shadows and highlights painted into the textures, so the lighting
   does the shading. The files aren't changed.
 
-![Per-pixel lighting: off on the left, on on the right](images/pbr-steps.jpg)
+![Per-pixel lighting: off on top, on below](images/pbr-steps.jpg)
 
-*Boston. Right: `rt_pbr=1` - the cobbles, bricks and steps show their bumps in the sun.*
+*Boston, the same view twice. Top: off. Bottom: `rt_pbr=1` at its default strengths - the bricks, the steps' edges and
+the statue show their bumps in the sun.*
 
-![Per-pixel lighting alone on the left, with detail materials and de-lighting on the right](images/pbr-detail.jpg)
+![Per-pixel lighting alone on top, with detail materials and de-lighting below](images/pbr-detail.jpg)
 
-*Left: `rt_pbr=1`. Right: with `rt_detail=1` and `rt_delight=1`.*
+*The same view. Top: `rt_pbr=1`. Bottom: with `rt_detail=1` and `rt_delight=1` - the dark patches painted into the
+cobbles even out and the stone gets grain. At this distance the difference is small: the detail layer shows up close.*
 
 ## Making the surface maps
 
