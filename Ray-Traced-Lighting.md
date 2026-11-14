@@ -14,13 +14,15 @@ All three follow one sun: the one the level's own lighting was made with (see `r
 
 *Boston. Left: the original. Right: `rt_shadows=1` - the cannons and the tree cast the sun's shadows.*
 
-![Ambient occlusion: off on the left, on on the right](images/rt-ao.jpg)
+![Ambient occlusion: off on top, on below](images/rt-ao.jpg)
 
-*Right: `rt_ao=1` - the ground darkens under the cannons and along the kerb.*
+*Boston, an alley, the same view twice. Top: off. Bottom: `rt_ao=1` (with `rt_ao_strength=1`, `rt_ao_radius=192`) -
+the corner, the ground along the walls and round the bin darken.*
 
-![Bounce light: shadows only on the left, shadows and bounce light on the right](images/rt-gi.jpg)
+![Bounce light: shadows only on top, shadows and bounce light below](images/rt-gi.jpg)
 
-*Left: shadows only. Right: shadows and `rt_gi=1` - the shade is lit by the sunlit ground round it.*
+*Boston, the same view twice. Top: shadows only. Bottom: with `rt_gi=1` (`rt_gi_strength=1.5`) - the stone steps, the
+statue and the alcoves pick up the warm light bounced off the sunlit brick.*
 
 ## Turning it on
 
