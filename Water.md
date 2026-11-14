@@ -6,13 +6,15 @@ sparkles where the sun catches the waves. The water's surface itself rises and f
 
 ![Water: off on the left, on on the right](images/water-close.jpg)
 
-*Barcelona's harbour. Right: `rt_water=1`.*
+*Australia, the same view twice, close to the water. Left: the game's flat sea. Right: `rt_water=1` with its default
+settings - waves, the sky and the cliff reflected, the shallows turning green over the sand.*
 
 ![Barcelona harbour](images/water-harbour.jpg)
 
 ![Australia's shore: off on the left, on on the right](images/water-shore.jpg)
 
-*Australia. Foam along the beach and the sea's colour with depth.*
+*Australia's beach, the same view twice. Right: `rt_water=1` - foam along the beach, the cliff reflected and the sea's
+colour with depth.*
 
 ## Turning it on
 
