@@ -11,9 +11,13 @@ by side and switched while you play:
 
 ![Original textures on the left, PBRify on the right](images/textures-pbrify.jpg)
 
-*Boston. Left: the original textures. Right: the PBRify set.*
+*Boston, the same view with the set switched in place (`textures pbrify`), a part of it enlarged twice. Left: the
+original textures. Right: the PBRify set.*
 
 ![Original textures on the left, SeedVR2 on the right](images/textures-seedvr2.jpg)
+
+*The same, with the SeedVR2 set: the bricks and the mortar a little crisper. At 1280 x 720 the sets change little; the
+gain shows at higher resolutions and up close.*
 
 ## Making a set
 
