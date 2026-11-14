@@ -7,7 +7,9 @@ before; move the sun or change its colour and the shadows, shade and bounce ligh
 
 ![Relit Boston: the level's own sun on top, the sun moved below](images/relit-sun.jpg)
 
-*Top: Boston relit with its own sun. Bottom: the sun moved with the console's `rt sun` - the shadows turn with it.*
+*The same view twice. Top: Boston relit with its own sun. Bottom: the sun moved low over the left with the console's
+`rt sun` - the bricks it now reaches brighten, and the cannons' and the tree's shadows turn with it. Both with
+`rt_shadows=1`, `rt_shadow_match_bake=0` (see below).*
 
 ## Turning it on
 
@@ -33,3 +35,7 @@ Needs the Vulkan renderer, `ray_tracing=1`, a GPU with ray queries and the 64-bi
   `rt sun source game` switches `rt_sun_source` without a restart.
 - `rt_sky_model=1` gives the sun the colour a real sky would (warm when low): the relit level takes it.
 - A level lit only by lamps (indoors) keeps its lighting.
+- Known problem (being fixed): with any sun but the level's own (`rt sun`, `rt_sun_source=game` or a direction),
+  `rt_shadow_match_bake=1` - the default - cuts square, hard-edged holes into the ray-traced shadows. Set
+  `rt_shadow_match_bake=0` while you move the sun. Long shadows that cross the whole square at a low sun are real:
+  the tall buildings around it cast them.
