@@ -11,7 +11,6 @@ tabs).
 | A controller button hides the mouse cursor; a key or mouse move shows it again; no rumble while you play on the keyboard | `[features] cursor_by_device=1` | 1 |
 | Outside split screen every connected controller plays as player 1 (the last one used) | `[features] single_player_any_pad=1` | 1 |
 | A widescreen front end; 0 brings back PartyMod's pillarboxed 4:3 menus | `[features] widescreen_menus=1` | 1 |
-| The menus' upscaled images and fonts (when the overlay was made with `make_menu_level.ts --hd-ui 4`) | `[features] hd_ui=1` (Options > Interface > HD menus) | 0 |
 | A level loads with its level-select picture and a clean bar; 0 the original loading pictures | `[features] level_select_loading_screens=1` | 1 |
 | GAME OPTIONS > CREATE 100% CAS | `[features] create_100_cas=1` | 1 |
 | Silence all sound from the first frame | `[features] mute_audio=1` | 0 |

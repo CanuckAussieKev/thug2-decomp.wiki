@@ -11,7 +11,6 @@ key or controller. Type a command and press Enter; Esc closes it.
 |---|---|
 | `help` | Lists the commands |
 | `scripts [text]` | The scripts running now (those whose names contain `text`), every level of each call stack |
-| `textures <set>` | Switches the [texture set](Texture-Sets) |
 | `demo record [name]`, `demo stop`, `demo play <name>`, `demo view <name>` | [Demos](Demos) |
 | `compare on / off / status / divider <0..1> / set <key> <value> / unset <key> / clear / labels <0/1>` | The [split comparison](Demos#the-split-comparison) |
 | `rt sun <x y z>` / `rt sun off` | Moves the sun for every effect (toward that direction) / puts it back; `rt sun` alone shows the sun each effect used |

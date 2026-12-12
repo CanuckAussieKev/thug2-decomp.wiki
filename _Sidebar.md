@@ -18,7 +18,6 @@
 **Looks**
 - [Art styles](Art-Styles)
 - [Camera effects](Camera-Effects)
-- [Texture sets](Texture-Sets)
 - [Frame rate](Frame-Rate)
 
 **Gameplay and content**

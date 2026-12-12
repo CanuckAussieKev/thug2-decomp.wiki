@@ -36,7 +36,6 @@ menus) are on, and each page gives the defaults.
 |---|---|
 | [Art styles](Art-Styles) | Toon, cel, comic, sketch, VHS, retro, watercolour, noir, thermal, Fish Eye, Fish Eye + VHS |
 | [Camera effects](Camera-Effects) | Motion blur, depth of field, colour grades |
-| [Texture sets](Texture-Sets) | The original textures or upscaled ones, switched while you play |
 | [Frame rate](Frame-Rate) | More frames than the game's 60 ticks, a faster tick (experimental), the FPS counter |
 
 ## Gameplay and content

@@ -37,5 +37,4 @@ Unlocked) keeps the game's own unlock rules. Career always keeps them.
 
 ## Tips
 
-- `hd_ui=1` uses the menus' 4x-upscaled images and fonts when the overlay was made with `make_menu_level.ts --hd-ui 4`.
 - The mouse works in every menu (`mouse_menus=1`, the default).

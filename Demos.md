@@ -80,7 +80,7 @@ The console: `compare on | off | status | divider <0..1> | set <key> <value> | u
 The ray-traced lighting pictures on this wiki were taken with it.
 
 Some settings can't differ per side and are drawn the same on both (named in the viewer's panel): the renderer,
-`ray_tracing`, `rt_hdr`, the upscaler (off while split), `rt_tessellation`, `rt_relit`, `msaa`, the texture set, and
+`ray_tracing`, `rt_hdr`, the upscaler (off while split), `rt_tessellation`, `rt_relit`, `msaa` and
 the effects drawn after the world (art styles, camera effects, grass).
 
 ## Comparing settings over a whole run

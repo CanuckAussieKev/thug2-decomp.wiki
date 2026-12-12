@@ -63,7 +63,5 @@ Runs on Vulkan; no ray tracing needed, but it looks best with [ray-traced lighti
 
 ## Tips and limits
 
-- Make the maps again after replacing textures (a [texture set](Texture-Sets) or a mod): a map is matched to its
-  texture's content, so a changed texture simply has none until then.
-- `--generator chord` uses a research model you fetch and run locally; textures it does badly on fall back to the
-  classical generator.
+- Make the maps again after replacing textures (a mod): a map is matched to its texture's content, so a changed
+  texture simply has none until then.
